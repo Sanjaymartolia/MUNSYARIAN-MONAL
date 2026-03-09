@@ -1,0 +1,234 @@
+[
+  {
+    "id": "munsyari",
+    "name": "Munsyari",
+    "state": "Uttarakhand",
+    "tagline": "The Little Kashmir of Kumaon",
+    "shortDescription": "A serene hill station at the base of the mighty Panchachuli peaks, known for its breathtaking vistas, tribal heritage, and untouched alpine meadows.",
+    "overview": "Munsyari sits at an elevation of 2,298 meters in the Pithoragarh district of Uttarakhand, cradled by the magnificent Panchachuli massif. This remote gem offers a rare blend of Himalayan grandeur and cultural authenticity — from the Johar Valley's ancient trade routes to the glacial lakes that dot its highlands. The town serves as the base camp for treks to Milam Glacier, Khaliya Top, and Nanda Devi East. Its Bhotia tribal heritage, visible in local crafts and festivals, adds a layer of cultural richness rarely found in mainstream tourism.",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800&q=80",
+    "heroImage": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1600&q=80",
+    "bestTimeToVisit": "March to June, September to November",
+    "altitude": "2,298 m",
+    "highlights": [
+      "Panoramic Panchachuli peak views at sunrise and sunset",
+      "Khaliya Top alpine meadow trek with 360° mountain vistas",
+      "Birthi Falls — a 126-meter cascade through dense forest",
+      "Tribal Heritage Museum showcasing Bhotia culture and artifacts",
+      "Milam Glacier trek through the historic Johar Valley trade route",
+      "Darkot village for handwoven Bhotia shawls and local crafts"
+    ],
+    "travelTips": [
+      "Nearest airport is Pantnagar (275 km). Hire a taxi or take a bus from Almora or Pithoragarh.",
+      "Roads can be tricky during monsoon (July–August). Check conditions before traveling.",
+      "Carry warm layers even in summer — nights drop to 5–8°C.",
+      "Local homestays offer the most authentic experience and support the community.",
+      "Hire a local guide for glacier treks — essential for safety and route knowledge.",
+      "Mobile connectivity is limited. BSNL works best in the area."
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": "kedarnath",
+    "name": "Kedarnath",
+    "state": "Uttarakhand",
+    "tagline": "The Sacred Abode of Lord Shiva",
+    "shortDescription": "One of the holiest Hindu pilgrimage sites, nestled among glacial peaks at 3,583 meters with the ancient stone temple at its heart.",
+    "overview": "Kedarnath is one of the four sacred Char Dham sites and home to one of the twelve Jyotirlingas. The thousand-year-old stone temple, attributed to Adi Shankaracharya, stands resolute at 3,583 meters against a backdrop of snow-clad peaks and the Mandakini river. The 16-kilometer trek from Gaurikund is a rite of passage for pilgrims and adventurers alike, passing through rhododendron forests, waterfalls, and mountain villages. The 2013 floods reshaped the landscape but the temple survived — a testament to its extraordinary engineering.",
+    "image": "https://images.unsplash.com/photo-1623849584498-46e5a5bb75c7?w=800&q=80",
+    "heroImage": "https://images.unsplash.com/photo-1623849584498-46e5a5bb75c7?w=1600&q=80",
+    "bestTimeToVisit": "May to June, September to October",
+    "altitude": "3,583 m",
+    "highlights": [
+      "Ancient Kedarnath Temple — over 1,200 years old",
+      "16 km pilgrimage trek from Gaurikund through stunning valleys",
+      "Chorabari Glacier and Gandhi Sarovar lake",
+      "Bhairavnath Temple with commanding valley views",
+      "Vasuki Tal — a pristine glacial lake at 4,135 meters",
+      "Helicopter views of the Mandakini valley"
+    ],
+    "travelTips": [
+      "The temple opens only from April/May to November (Akshaya Tritiya to Diwali).",
+      "Start the trek early morning to reach before afternoon weather changes.",
+      "Acclimatize at Gaurikund or Sonprayag before attempting the trek.",
+      "Pony and palki services available for those who can't trek the full distance.",
+      "Carry rain gear — weather shifts rapidly at this altitude.",
+      "Book helicopter rides well in advance during peak season."
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": "valley-of-flowers",
+    "name": "Valley of Flowers",
+    "state": "Uttarakhand",
+    "tagline": "A UNESCO World Heritage Alpine Wonderland",
+    "shortDescription": "A high-altitude national park bursting with over 600 species of wildflowers, rare butterflies, and endangered Himalayan wildlife.",
+    "overview": "The Valley of Flowers National Park, a UNESCO World Heritage Site, is a breathtaking alpine meadow at 3,658 meters in the Chamoli district. Discovered by mountaineer Frank Smythe in 1931, this 87.5 sq km park transforms into a living canvas of color during the monsoon months. Over 600 species of flowering plants — including brahmakamal, blue poppies, and cobra lilies — carpet the valley floor against a backdrop of glacial peaks. The park is also home to the endangered snow leopard, Himalayan black bear, and musk deer.",
+    "image": "https://images.unsplash.com/photo-1515552726023-7125c8d07fb3?w=800&q=80",
+    "heroImage": "https://images.unsplash.com/photo-1515552726023-7125c8d07fb3?w=1600&q=80",
+    "bestTimeToVisit": "July to September (peak bloom)",
+    "altitude": "3,658 m",
+    "highlights": [
+      "Over 600 species of wildflowers in a single valley",
+      "UNESCO World Heritage Site with pristine ecosystems",
+      "Rare Himalayan blue poppy and brahmakamal sightings",
+      "Nearby Hemkund Sahib — the highest Gurudwara in the world",
+      "Rich butterfly diversity with over 100 species documented",
+      "Pushpawati River flowing through the valley floor"
+    ],
+    "travelTips": [
+      "The park is open only from June to October. Peak bloom is mid-July to mid-August.",
+      "Base yourself at Ghangaria — the only village near the valley entrance.",
+      "The 13 km trek from Govindghat to Ghangaria is the access route.",
+      "Entry permits are required. Obtain from the forest department at Ghangaria.",
+      "Carry waterproof boots — the trail gets muddy during monsoon.",
+      "No camping allowed inside the park. Return to Ghangaria before dark."
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": "spiti-valley",
+    "name": "Spiti Valley",
+    "state": "Himachal Pradesh",
+    "tagline": "The Middle Land Between Tibet and India",
+    "shortDescription": "A cold desert valley of ancient monasteries, fossil-rich terrain, and some of the highest inhabited villages on Earth.",
+    "overview": "Spiti Valley, meaning 'The Middle Land,' is a remote cold desert at elevations between 3,800 and 4,600 meters in Himachal Pradesh. This trans-Himalayan region shares more with the Tibetan Plateau than with the Indian plains — stark, windswept landscapes, ancient Buddhist monasteries perched on impossible cliffs, and villages that have preserved their way of life for centuries. Key is the thousand-year-old Ki Monastery, the mummified monk at Gue, and Chandratal — a crescent-shaped glacial lake that glows turquoise at dawn.",
+    "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=800&q=80",
+    "heroImage": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=1600&q=80",
+    "bestTimeToVisit": "June to September",
+    "altitude": "3,800 – 4,600 m",
+    "highlights": [
+      "Ki Monastery — a 1,000-year-old gompa on a dramatic hilltop",
+      "Chandratal Lake with its surreal turquoise waters",
+      "Dhankar Monastery perched on eroding cliffs above the confluence",
+      "Komic — one of the highest villages in the world with a motorable road",
+      "Fossils dating back 500 million years in the Spiti riverbed",
+      "Night skies rivaling the best observatories on Earth"
+    ],
+    "travelTips": [
+      "The valley is accessible by road only from June to September via Manali or Shimla.",
+      "Acclimatize properly — altitude sickness is a real risk above 4,000 meters.",
+      "Carry cash — ATMs are almost non-existent beyond Kaza.",
+      "Fuel up at every opportunity. Petrol stations are sparse.",
+      "Homestays in Langza and Komic offer incredible stargazing and cultural immersion.",
+      "Respect monastery etiquette — remove shoes, walk clockwise, ask before photographing."
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": "tawang",
+    "name": "Tawang",
+    "state": "Arunachal Pradesh",
+    "tagline": "Land of the Dawn-Lit Mountains",
+    "shortDescription": "Home to India's largest Buddhist monastery, dramatic mountain passes, and the vibrant Monpa tribal culture of the eastern Himalayas.",
+    "overview": "Tawang sits at 3,048 meters in western Arunachal Pradesh, reachable via the breathtaking Sela Pass at 4,170 meters. This culturally rich town is dominated by the Tawang Monastery — the largest in India and second-largest in the world after Lhasa's Potala Palace. The Monpa people, with their warm hospitality, vibrant festivals, and unique Buddhist traditions, make Tawang a cultural experience unlike any other in India. The region also holds deep historical significance from the 1962 Sino-Indian War.",
+    "image": "https://images.unsplash.com/photo-1503220317670-7fd05ae3ee82?w=800&q=80",
+    "heroImage": "https://images.unsplash.com/photo-1503220317670-7fd05ae3ee82?w=1600&q=80",
+    "bestTimeToVisit": "March to June, September to October",
+    "altitude": "3,048 m",
+    "highlights": [
+      "Tawang Monastery — India's largest Buddhist monastery",
+      "Sela Pass crossing at 4,170 meters with prayer flag-adorned lakes",
+      "Madhuri Lake (Sangetsar Tso) — formed by the 1950 earthquake",
+      "Tawang War Memorial honoring 1962 war heroes",
+      "Monpa tribal culture, festivals, and yak butter tea",
+      "Nuranang Falls — a stunning 100-meter waterfall near Jang"
+    ],
+    "travelTips": [
+      "Indian nationals need an Inner Line Permit (ILP) for Arunachal Pradesh.",
+      "Foreign nationals need a Protected Area Permit (PAP) — plan well ahead.",
+      "The road from Tezpur/Guwahati is scenic but grueling (12–14 hours).",
+      "Sela Pass can be snowbound from November to March. Check road status.",
+      "Try the local Monpa cuisine — thukpa, momos, and rice beer are staples.",
+      "The Losar Festival (Feb–Mar) is the best time to experience Monpa culture."
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": "leh-ladakh",
+    "name": "Leh Ladakh",
+    "state": "Ladakh (UT)",
+    "tagline": "The Land of High Passes",
+    "shortDescription": "A stark, high-altitude desert of turquoise lakes, ancient monasteries, and the world's highest motorable roads.",
+    "overview": "Leh, the capital of the union territory of Ladakh, sits at 3,524 meters surrounded by the Karakoram and Himalayan ranges. This is a land of extremes — scorching sun and freezing nights, barren mountains and vivid turquoise lakes, ancient Buddhist culture and modern adventure tourism. From the iconic Pangong Tso and Nubra Valley to the highest motorable pass at Khardung La (5,359 m), Ladakh offers experiences that redefine the meaning of travel. The Chadar Trek on the frozen Zanskar River remains one of the world's most legendary winter adventures.",
+    "image": "https://images.unsplash.com/photo-1593181629936-11c609b8db9b?w=800&q=80",
+    "heroImage": "https://images.unsplash.com/photo-1593181629936-11c609b8db9b?w=1600&q=80",
+    "bestTimeToVisit": "June to September (summer), January to February (Chadar Trek)",
+    "altitude": "3,524 m",
+    "highlights": [
+      "Pangong Tso — a 134 km lake that changes colors through the day",
+      "Khardung La — one of the world's highest motorable passes",
+      "Nubra Valley with Bactrian double-humped camels at Hunder",
+      "Thiksey Monastery — often called the mini Potala Palace",
+      "Magnetic Hill and the Zanskar-Indus confluence",
+      "Chadar Trek on the frozen Zanskar River in winter"
+    ],
+    "travelTips": [
+      "Fly into Kushok Bakula Rimpochee Airport (Leh). Spend 2 days acclimatizing.",
+      "Inner Line Permits required for Pangong, Nubra, and other restricted areas.",
+      "Altitude sickness is common. Drink plenty of water, avoid exertion on day one.",
+      "Rent a Royal Enfield for the full Ladakh road trip experience.",
+      "Carry layers — temperatures swing 30°C between day and night.",
+      "Visit during the Hemis Festival (June–July) for masked dances and celebrations."
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": "auli",
+    "name": "Auli",
+    "state": "Uttarakhand",
+    "tagline": "India's Premier Ski Destination",
+    "shortDescription": "A pristine ski resort with sweeping views of Nanda Devi, connected by Asia's longest cable car and surrounded by oak and conifer forests.",
+    "overview": "Auli, at 2,519 meters in the Chamoli district of Uttarakhand, is India's most recognized skiing destination. The slopes here offer a 500-meter drop with runs suitable for beginners and intermediates, all framed by panoramic views of Nanda Devi (7,816 m), Kamet, and Mana Parbat. Connected to Joshimath by Asia's longest cable car (4 km), Auli transforms from a winter skiing paradise to a summer trekking haven. The lush meadows, known as 'bugyal,' are carpeted with wildflowers from May to June.",
+    "image": "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
+    "heroImage": "https://images.unsplash.com/photo-1548013146-72479768bada?w=1600&q=80",
+    "bestTimeToVisit": "November to March (skiing), May to June (trekking)",
+    "altitude": "2,519 m",
+    "highlights": [
+      "Skiing on slopes with Nanda Devi views",
+      "Asia's longest cable car ride from Joshimath",
+      "Gurso Bugyal — a lush alpine meadow at 3,056 meters",
+      "Artificial lake for snow-making at 2,725 meters",
+      "Gateway to Kuari Pass trek and Nanda Devi Sanctuary",
+      "Chenab Lake surrounded by oak and deodar forests"
+    ],
+    "travelTips": [
+      "Best skiing conditions are January to March. GMVN runs ski courses.",
+      "Book the cable car ride early — it gets crowded in peak season.",
+      "Joshimath (16 km away) has more accommodation and dining options.",
+      "Carry your own ski gear if possible — rental quality varies.",
+      "The road from Rishikesh takes 10–12 hours. Break the journey at Pipalkoti.",
+      "Check Joshimath land subsidence updates before planning winter trips."
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": "kasol",
+    "name": "Kasol",
+    "state": "Himachal Pradesh",
+    "tagline": "Mini Israel of India",
+    "shortDescription": "A backpacker haven in the Parvati Valley known for its riverside campsites, trance culture, and easy access to Kheerganga hot springs.",
+    "overview": "Kasol is a compact village on the banks of the Parvati River in Himachal Pradesh's Kullu district, sitting at 1,640 meters. What was once a quiet hamlet has become India's most popular backpacker destination, drawing travelers with its laid-back vibe, Israeli cafes, riverside camping, and proximity to legendary treks like Kheerganga and Sar Pass. The village is a gateway to the Parvati Valley — a region of hot springs, ancient temples, and dense pine forests. Despite its popularity, the surrounding villages of Tosh, Malana, and Grahan retain their old-world charm.",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800&q=80",
+    "heroImage": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=1600&q=80",
+    "bestTimeToVisit": "March to June, September to November",
+    "altitude": "1,640 m",
+    "highlights": [
+      "Riverside camping along the Parvati River",
+      "Kheerganga hot springs trek through pine forests",
+      "Israeli and international cafe culture",
+      "Tosh village for panoramic valley views and quiet stays",
+      "Manikaran Sahib — hot springs and a sacred Gurudwara",
+      "Sar Pass trek for alpine lake and meadow views"
+    ],
+    "travelTips": [
+      "Bhuntar (30 km) is the nearest airport. Buses run frequently from Bhuntar and Kullu.",
+      "Kasol gets very crowded on weekends and holidays. Visit midweek for peace.",
+      "Explore Tosh, Grahan, and Kalga for quieter alternatives to Kasol.",
+      "The Kheerganga trek is 12 km one-way. Start early and carry water.",
+      "Respect local customs in Malana — don't touch walls or people uninvited.",
+      "River currents are strong during monsoon. Avoid swimming in the Parvati River."
+    ],
+    "rating": 4.4
+  }
+]

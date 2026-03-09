@@ -1,0 +1,326 @@
+{
+  "munsyari": {
+    "3": [
+      {
+        "day": 1,
+        "title": "Arrival & Panchachuli Views",
+        "activities": [
+          "Arrive in Munsyari and check into a homestay with mountain views",
+          "Visit the Tribal Heritage Museum to learn about Bhotia culture",
+          "Evening walk to the Panchachuli sunset viewpoint",
+          "Warm dinner with local Kumaoni cuisine"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Khaliya Top Trek",
+        "activities": [
+          "Early morning start for Khaliya Top trek (8 km)",
+          "Trek through rhododendron forests and alpine meadows",
+          "Reach the bugyal for 360° panoramic views of Panchachuli",
+          "Descend and relax with hot chai at a local dhaba"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Waterfalls & Culture",
+        "activities": [
+          "Morning visit to Birthi Falls (126 meters)",
+          "Drive to Darkot village for Bhotia shawl shopping",
+          "Visit Maheshwari Kund lake",
+          "Departure with memories of the mountains"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "day": 1,
+        "title": "Arrival & Settling In",
+        "activities": [
+          "Arrive and acclimate to the altitude",
+          "Visit Nanda Devi Temple and local market",
+          "Sunset at Panchachuli viewpoint",
+          "Traditional dinner at homestay"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Khaliya Top Trek",
+        "activities": [
+          "Full day trek to Khaliya Top",
+          "Explore the vast alpine meadows",
+          "Photography session with mountain backdrop",
+          "Return to Munsyari by evening"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Birthi Falls & Villages",
+        "activities": [
+          "Morning at Birthi Falls",
+          "Visit Darkot village for weaving demonstrations",
+          "Afternoon at Maheshwari Kund",
+          "Evening bonfire at homestay"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Milam Glacier Trail",
+        "activities": [
+          "Drive to Lilam village (starting point)",
+          "Begin the Milam Glacier approach trek",
+          "Explore the historic Johar Valley trade route",
+          "Camp or return to Munsyari"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Departure Day",
+        "activities": [
+          "Sunrise views of Panchachuli",
+          "Last walk through the town",
+          "Pick up local handicrafts and spices",
+          "Departure towards Almora or onward journey"
+        ]
+      }
+    ]
+  },
+  "kedarnath": {
+    "3": [
+      {
+        "day": 1,
+        "title": "Journey to Gaurikund",
+        "activities": [
+          "Arrive at Sonprayag and acclimatize",
+          "Short drive to Gaurikund base",
+          "Visit Gauri Temple and hot springs",
+          "Prepare for the trek with gear check"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Trek to Kedarnath Temple",
+        "activities": [
+          "Early morning 16 km trek to Kedarnath",
+          "Pass through Rambara, Linchauli, and mountain valleys",
+          "Reach the sacred Kedarnath Temple",
+          "Evening aarti at the ancient shrine"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Exploration & Return",
+        "activities": [
+          "Sunrise darshan at Kedarnath Temple",
+          "Visit Bhairavnath Temple for valley views",
+          "Trek back to Gaurikund",
+          "Depart from Sonprayag"
+        ]
+      }
+    ]
+  },
+  "spiti-valley": {
+    "3": [
+      {
+        "day": 1,
+        "title": "Arrival in Kaza",
+        "activities": [
+          "Arrive in Kaza and acclimatize",
+          "Explore the local market and monastery",
+          "Visit the Sakya Tangyud Monastery",
+          "Try traditional Spitian cuisine for dinner"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Monastery Circuit",
+        "activities": [
+          "Morning visit to Ki Monastery",
+          "Drive to Kibber and Komic villages",
+          "Visit the world's highest post office",
+          "Stargazing session at night"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Chandratal & Departure",
+        "activities": [
+          "Early drive to Chandratal Lake",
+          "Explore the turquoise crescent lake",
+          "Photography at the surrounding peaks",
+          "Begin return journey"
+        ]
+      }
+    ]
+  },
+  "leh-ladakh": {
+    "3": [
+      {
+        "day": 1,
+        "title": "Acclimatization in Leh",
+        "activities": [
+          "Arrive and rest for altitude acclimatization",
+          "Gentle walk around Leh Market and Shanti Stupa",
+          "Visit Leh Palace overlooking the town",
+          "Light dinner and early rest"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Monasteries & Confluence",
+        "activities": [
+          "Visit Thiksey Monastery (mini Potala Palace)",
+          "Explore Hemis Monastery — Ladakh's wealthiest",
+          "See the Zanskar-Indus river confluence",
+          "Stop at Magnetic Hill and Gurudwara Pathar Sahib"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Pangong Lake Excursion",
+        "activities": [
+          "Drive to Pangong Tso via Chang La (5,360 m)",
+          "Spend time at the color-changing lake",
+          "Photography at Pangong's iconic shores",
+          "Return to Leh"
+        ]
+      }
+    ]
+  },
+  "kasol": {
+    "3": [
+      {
+        "day": 1,
+        "title": "Arrival & Riverside Vibes",
+        "activities": [
+          "Arrive in Kasol and find a riverside camp or guesthouse",
+          "Explore cafes and the local hippie market",
+          "Walk along the Parvati River",
+          "Evening at an Israeli cafe with live music"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Kheerganga Hot Springs Trek",
+        "activities": [
+          "Early start for the 12 km Kheerganga trek",
+          "Trek through pine forests and waterfalls",
+          "Reach the natural hot springs at the top",
+          "Soak in the hot springs with valley views"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Tosh & Manikaran",
+        "activities": [
+          "Morning visit to Tosh village for mountain views",
+          "Afternoon at Manikaran Gurudwara and hot springs",
+          "Try langar at the Gurudwara",
+          "Depart from Kasol"
+        ]
+      }
+    ]
+  },
+  "valley-of-flowers": {
+    "3": [
+      {
+        "day": 1,
+        "title": "Trek to Ghangaria",
+        "activities": [
+          "Drive to Govindghat and begin the 13 km trek",
+          "Cross hanging bridges and follow the Pushpawati River",
+          "Arrive at Ghangaria base village",
+          "Rest and prepare for the valley visit"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Valley of Flowers",
+        "activities": [
+          "Early trek into the Valley of Flowers (3 km from Ghangaria)",
+          "Explore the UNESCO heritage alpine meadow",
+          "Photograph rare blue poppies and brahmakamal",
+          "Return to Ghangaria by evening"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Hemkund Sahib & Return",
+        "activities": [
+          "Optional trek to Hemkund Sahib (6 km, 4,329 m)",
+          "Visit the world's highest Gurudwara",
+          "Trek back down to Govindghat",
+          "Departure"
+        ]
+      }
+    ]
+  },
+  "tawang": {
+    "3": [
+      {
+        "day": 1,
+        "title": "Arrival via Sela Pass",
+        "activities": [
+          "Drive from Tezpur/Bomdila over Sela Pass (4,170 m)",
+          "Stop at Sela Lake with prayer flags",
+          "Arrive in Tawang and check in",
+          "Evening stroll through Tawang town"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Monastery & War Memorial",
+        "activities": [
+          "Morning visit to Tawang Monastery",
+          "Explore the museum and prayer halls",
+          "Visit the Tawang War Memorial",
+          "Try local Monpa thukpa and momos"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Lakes & Departure",
+        "activities": [
+          "Drive to Madhuri Lake (Sangetsar Tso)",
+          "Visit Nuranang Falls",
+          "Shopping for local handicrafts",
+          "Begin return journey"
+        ]
+      }
+    ]
+  },
+  "auli": {
+    "3": [
+      {
+        "day": 1,
+        "title": "Cable Car & Views",
+        "activities": [
+          "Arrive in Joshimath",
+          "Take Asia's longest cable car to Auli",
+          "Check in and enjoy Nanda Devi views",
+          "Evening walk around the slopes"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Skiing or Trekking",
+        "activities": [
+          "Skiing lessons on the slopes (winter) or meadow trek (summer)",
+          "Visit Chenab Lake through forest trails",
+          "Trek to Gurso Bugyal for panoramic views",
+          "Hot chocolate and mountain views at the resort"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Exploration & Departure",
+        "activities": [
+          "Sunrise over Nanda Devi",
+          "Visit the artificial lake",
+          "Cable car back to Joshimath",
+          "Departure or onward to Badrinath"
+        ]
+      }
+    ]
+  }
+}

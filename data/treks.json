@@ -1,0 +1,97 @@
+[
+  {
+    "id": "khalia-top",
+    "name": "Khaliya Top",
+    "location": "Munsyari, Uttarakhand",
+    "difficulty": "Easy",
+    "altitude": "3,500 m",
+    "duration": "2 days",
+    "durationDays": 2,
+    "distance": "8 km one way",
+    "bestSeason": "March to June, September to November",
+    "description": "A gentle alpine meadow trek offering unobstructed 360° views of the Panchachuli massif. The trail winds through rhododendron and oak forests, opening onto a vast bugyal carpeted with wildflowers in spring. Perfect for beginners and photography enthusiasts.",
+    "image": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=800&q=80",
+    "highlights": [
+      "360° panorama of Panchachuli, Nanda Devi, and Rajrambha peaks",
+      "Rhododendron forests in full bloom (March–April)",
+      "Vast alpine meadows ideal for camping",
+      "Stunning sunrise and sunset views"
+    ]
+  },
+  {
+    "id": "kedarkantha",
+    "name": "Kedarkantha",
+    "location": "Uttarkashi, Uttarakhand",
+    "difficulty": "Moderate",
+    "altitude": "3,810 m",
+    "duration": "4 days",
+    "durationDays": 4,
+    "distance": "18 km round trip",
+    "bestSeason": "December to April (best: Jan–Feb for snow)",
+    "description": "India's most popular winter trek, Kedarkantha takes you through snow-laden forests, frozen streams, and pristine campsites before a thrilling summit push with 360° Himalayan views. The trail from Sankri passes through charming Garhwali villages and dense pine forests.",
+    "image": "https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?w=800&q=80",
+    "highlights": [
+      "Summit climb through deep snow with panoramic views",
+      "Juda Ka Talab — a frozen forest lake campsite",
+      "Pine and oak forests blanketed in snow",
+      "Cultural experience in Sankri village"
+    ]
+  },
+  {
+    "id": "valley-of-flowers-trek",
+    "name": "Valley of Flowers Trek",
+    "location": "Chamoli, Uttarakhand",
+    "difficulty": "Moderate",
+    "altitude": "3,658 m",
+    "duration": "6 days",
+    "durationDays": 6,
+    "distance": "38 km round trip",
+    "bestSeason": "July to September",
+    "description": "Trek to a UNESCO World Heritage alpine meadow bursting with over 600 species of wildflowers. The trail from Govindghat follows the Pushpawati River through dramatic gorges and waterfalls, culminating in a vast valley of color backed by glacial peaks.",
+    "image": "https://images.unsplash.com/photo-1515552726023-7125c8d07fb3?w=800&q=80",
+    "highlights": [
+      "600+ species of Himalayan wildflowers",
+      "Rare blue poppy and brahmakamal sightings",
+      "Option to visit Hemkund Sahib (4,329 m)",
+      "Pristine waterfalls and glacial streams"
+    ]
+  },
+  {
+    "id": "dayara-bugyal",
+    "name": "Dayara Bugyal",
+    "location": "Uttarkashi, Uttarakhand",
+    "difficulty": "Easy",
+    "altitude": "3,408 m",
+    "duration": "3 days",
+    "durationDays": 3,
+    "distance": "14 km round trip",
+    "bestSeason": "May to June, September to November",
+    "description": "One of the most expansive high-altitude meadows in India, Dayara Bugyal stretches endlessly at 3,408 meters. The trek passes through dense oak and rhododendron forests before revealing a breathtaking grassland with views of Bandarpoonch, Draupadi Ka Danda, and other Garhwal peaks.",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
+    "highlights": [
+      "Vast alpine meadow stretching to the horizon",
+      "Bandarpoonch and Srikanth peak views",
+      "Wildflower carpets in summer",
+      "Excellent camping and stargazing"
+    ]
+  },
+  {
+    "id": "hampta-pass",
+    "name": "Hampta Pass",
+    "location": "Kullu to Lahaul, Himachal Pradesh",
+    "difficulty": "Moderate",
+    "altitude": "4,270 m",
+    "duration": "5 days",
+    "durationDays": 5,
+    "distance": "26 km one way",
+    "bestSeason": "June to September",
+    "description": "Hampta Pass is a dramatic crossover trek from the lush green Kullu Valley to the stark, barren landscapes of Lahaul. The trail traverses glacial moraines, river crossings, and a thrilling pass at 4,270 meters, with an optional side trip to the pristine Chandratal Lake.",
+    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80",
+    "highlights": [
+      "Dramatic landscape contrast — green valleys to cold desert",
+      "Glacier crossings and river fords",
+      "Chandratal Lake side trip (turquoise glacial lake)",
+      "Spectacular campsites at Balu Ka Ghera"
+    ]
+  }
+]
